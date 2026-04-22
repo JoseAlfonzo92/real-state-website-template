@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your trusted real estate agency for buying, selling, and renting properties.">
+    <title>Real Estate Agency</title>
+    <link rel="stylesheet" href="assets/style/index.css">
+    <link rel="stylesheet" href="assets/style/properties.css">
+
+    <!-- google font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+
+   <!-- favicon -->
+     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="assets/favicon/site.webmanifest">
+
+   <!-- font awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Header -->
+<header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">Real Estate Agency</a>
+        <!-- Hamburger Menu Icon -->
+        <button class="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <!-- Navigation -->
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="properties.html">Properties</a>
+            <a href="agents.html">Agents</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero-properties">
+  <div class="container-properties-hero">
+    <h1>Our Properties</h1>
+    <p>Discover your dream home from our exclusive listings of houses, apartments, and villas.</p>
+  </div>
+</section>
+
+
+<!-- Properties Section -->
+<section class="properties" aria-labelledby="properties-heading">
+  <div class="container-properties">
+    <h2 id="properties-heading">Featured Properties</h2>
+    <p>Explore our handpicked listings of premium houses, modern apartments, and luxurious villas.</p>
+
+    <!-- Search Bar -->
+<div class="property-search-form">
+  <label for="search" class="visually-hidden">Search properties</label>
+  <input 
+  type="search" 
+  id="search"
+  name="q"
+  placeholder="Search by city, type, or price range..."
+  aria-label="Search properties"
+  autocomplete="off">
+
+  <button type="button" id="btn-search" class="btn-search">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span>Search</span>
+  </button>
+</div>
+
+    <div class="property-grid">
+   <!-- Property 1 -->
+<article class="property-card"
+  data-title="Cozy Family Home"
+  data-city="Orlando"
+  data-type="House"
+  data-price="720000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-1.html">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880136/image-propertie-1_gksiun.jpg" alt="Cozy Family Home">
+    </a>
+    
+    <span class="property-type">House</span>
+  </div>
+  <div class="property-info">
+    <h3>Cozy Family Home</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> 25 Oakwood Ave, Orlando</p>
+    <p class="price">$720,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 3 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 180 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-1.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 2 -->
+<article class="property-card"
+  data-title="City Center Apartment"
+  data-city="San Francisco"
+  data-type="Apartment"
+  data-price="2850">
+  <div class="property-image">
+    <a href="pages/property-pages/property-2.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880137/image-propertie-2_y1l6tx.jpg" alt="City Center Apartment">
+    </a>
+    
+    <span class="property-type">Apartment</span>
+  </div>
+  <div class="property-info">
+    <h3>City Center Apartment</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> 78 Main St, San Francisco</p>
+    <p class="price">$2,850 / month</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 2 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 110 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-2.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 3 -->
+<article class="property-card"
+  data-title="Luxury Villa with Pool"
+  data-city="Los Angeles"
+  data-type="Villa"
+  data-price="4200000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-3.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880138/image-propertie-3_he4kcp.jpg" alt="Luxury Villa with Pool">
+    </a>
+    
+    <span class="property-type">Villa</span>
+  </div>
+  <div class="property-info">
+    <h3>Luxury Villa with Pool</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> Beverly Hills, LA</p>
+    <p class="price">$4,200,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 5 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 6 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 560 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-3.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 4 -->
+<article class="property-card"
+  data-title="Modern Condo"
+  data-city="Seattle"
+  data-type="Condo"
+  data-price="1250000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-4.html">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880140/image-propertie-4_ykhdik.webp" alt="Modern Condo">
+    </a>
+    
+    <span class="property-type">Condo</span>
+  </div>
+  <div class="property-info">
+    <h3>Modern Condo</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> 9th Ave, Seattle</p>
+    <p class="price">$1,250,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 3 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 200 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-4.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 5 -->
+<article class="property-card"
+  data-title="Mountain Cabin"
+  data-city="Aspen"
+  data-type="Cabin"
+  data-price="980000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-5.html">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880141/image-propertie-5_lxghof.avif" alt="Mountain Cabin">
+    </a>
+    
+    <span class="property-type">Cabin</span>
+  </div>
+  <div class="property-info">
+    <h3>Mountain Cabin</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> Aspen, Colorado</p>
+    <p class="price">$980,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 3 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 150 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-5.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 6 -->
+<article class="property-card"
+  data-title="Downtown Penthouse"
+  data-city="New York"
+  data-type="Penthouse"
+  data-price="5800000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-6.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880141/image-propertie-6_q3997k.webp" alt="Downtown Penthouse">
+    </a>
+    
+    <span class="property-type">Penthouse</span>
+  </div>
+  <div class="property-info">
+    <h3>Downtown Penthouse</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> Manhattan, New York</p>
+    <p class="price">$5,800,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 4 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 4 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 420 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-6.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 7 -->
+<article class="property-card"
+  data-title="Beachfront Bungalow"
+  data-city="Miami"
+  data-type="Bungalow"
+  data-price="1350000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-7.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880143/propertie-7_oxtwnr.jpg" alt="Beachfront Bungalow">
+    </a>
+    
+    <span class="property-type">Bungalow</span>
+  </div>
+  <div class="property-info">
+    <h3>Beachfront Bungalow</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> Ocean Drive, Miami</p>
+    <p class="price">$1,350,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 3 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 3 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 220 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-7.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 8 -->
+<article class="property-card"
+  data-title="Countryside Cottage"
+  data-city="Nashville"
+  data-type="Cottage"
+  data-price="460000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-8.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880144/propertie-8_syn0lq.jpg" alt="Countryside Cottage">
+    </a>
+    
+    <span class="property-type">Cottage</span>
+  </div>
+  <div class="property-info">
+    <h3>Countryside Cottage</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> 12 Willow Lane, Nashville</p>
+    <p class="price">$460,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 2 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 1 Bath</li>
+      <li><i class="fa-solid fa-square"></i> 95 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-8.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 9 -->
+<article class="property-card"
+  data-title="Lakeview Retreat"
+  data-city="Minneapolis"
+  data-type="Cabin"
+  data-price="870000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-9.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880145/propertie-9_ci8adk.jpg" alt="Lakeview Retreat">
+    </a>
+    
+    <span class="property-type">Cabin</span>
+  </div>
+  <div class="property-info">
+    <h3>Lakeview Retreat</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> Lake Harriet, Minneapolis</p>
+    <p class="price">$870,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 3 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 160 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-9.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 10 -->
+<article class="property-card"
+  data-title="Urban Loft Apartment"
+  data-city="Chicago"
+  data-type="Loft"
+  data-price="3100">
+  <div class="property-image">
+    <a href="pages/property-pages/property-10.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880146/propertie-10_fy5alg.jpg" alt="Urban Loft Apartment">
+    </a>
+    
+    <span class="property-type">Loft</span>
+  </div>
+  <div class="property-info">
+    <h3>Urban Loft Apartment</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> Downtown, Chicago</p>
+    <p class="price">$3,100 / month</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 1 Bed</li>
+      <li><i class="fa-solid fa-bath"></i> 1 Bath</li>
+      <li><i class="fa-solid fa-square"></i> 85 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-10.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 11 -->
+<article class="property-card"
+  data-title="Rustic Farmhouse"
+  data-city="Austin"
+  data-type="Farmhouse"
+  data-price="890000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-11.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880147/propertie-11_jc2mmp.jpg" alt="Rustic Farmhouse">
+    </a>
+    
+    <span class="property-type">Farmhouse</span>
+  </div>
+  <div class="property-info">
+    <h3>Rustic Farmhouse</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> 88 Greenfield Rd, Austin</p>
+    <p class="price">$890,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 4 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 3 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 250 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-11.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 12 -->
+<article class="property-card"
+  data-title="Seaside Villa"
+  data-city="San Diego"
+  data-type="Villa"
+  data-price="2850000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-12.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880148/propertie-12_ninacf.webp" alt="Seaside Villa">
+    </a>
+    
+    <span class="property-type">Villa</span>
+  </div>
+  <div class="property-info">
+    <h3>Seaside Villa</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> Pacific Beach, San Diego</p>
+    <p class="price">$2,850,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 5 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 4 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 480 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-12.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 13 -->
+<article class="property-card"
+  data-title="Suburban Townhouse"
+  data-city="Dallas"
+  data-type="Townhouse"
+  data-price="640000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-13.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880149/propertie-13_s7x6va.jpg" alt="Suburban Townhouse">
+    </a>
+    
+    <span class="property-type">Townhouse</span>
+  </div>
+  <div class="property-info">
+    <h3>Suburban Townhouse</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> 15 Maple St, Dallas</p>
+    <p class="price">$640,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 3 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 140 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-13.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 14 -->
+<article class="property-card"
+  data-title="Luxury Skyview Apartment"
+  data-city="Toronto"
+  data-type="Apartment"
+  data-price="1950000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-14.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880150/propertie-14_n0hp4f.jpg" alt="Luxury Skyview Apartment">
+    </a>
+    
+    <span class="property-type">Apartment</span>
+  </div>
+  <div class="property-info">
+    <h3>Luxury Skyview Apartment</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> 200 King St, Toronto</p>
+    <p class="price">$1,950,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 3 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 3 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 190 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-14.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 15 -->
+<article class="property-card"
+  data-title="Eco-Friendly Smart Home"
+  data-city="Portland"
+  data-type="House"
+  data-price="1090000">
+  <div class="property-image">
+    <a href="pages/property-pages/property-15.html">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880151/propertie-15_hwuzby.jpg" alt="Eco-Friendly Smart Home">
+    </a>
+    
+    <span class="property-type">House</span>
+  </div>
+  <div class="property-info">
+    <h3>Eco-Friendly Smart Home</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> 92 Oak Grove, Portland</p>
+    <p class="price">$1,090,000</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 4 Beds</li>
+      <li><i class="fa-solid fa-bath"></i> 3 Baths</li>
+      <li><i class="fa-solid fa-square"></i> 230 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-15.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+<!-- Property 16 -->
+<article class="property-card"
+  data-title="Downtown Studio Flat"
+  data-city="Boston"
+  data-type="Studio"
+  data-price="1850">
+  <div class="property-image">
+    <a href="pages/property-pages/property-16.html">
+<img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1776880152/propertie-16_kavqzr.jpg" alt="Downtown Studio Flat">
+    </a>
+    
+    <span class="property-type">Studio</span>
+  </div>
+  <div class="property-info">
+    <h3>Downtown Studio Flat</h3>
+    <p class="location"><i class="fa-solid fa-location-dot"></i> Beacon Hill, Boston</p>
+    <p class="price">$1,850 / month</p>
+    <ul class="property-details">
+      <li><i class="fa-solid fa-bed"></i> 1 Bed</li>
+      <li><i class="fa-solid fa-bath"></i> 1 Bath</li>
+      <li><i class="fa-solid fa-square"></i> 60 m²</li>
+    </ul>
+    <a href="pages/property-pages/property-16.html" class="view-details">View Details</a>
+  </div>
+</article>
+
+
+    </div>
+  </div>
+</section>
+
+
+
+
+ <!-- Footer Section -->
+<footer class="footer">
+    <div class="footer-container">
+      <!-- Address Section -->
+      <div class="footer-section">
+        <h3><i class="fas fa-map-marker-alt"></i> Address</h3>
+        <p>123 Main Street, Doral, FL 33178</p>
+      </div>
+  
+      <!-- Contact Section -->
+      <div class="footer-section">
+        <h3><i class="fas fa-phone-alt"></i> Contact</h3>
+        <p><!-- <i class="fas fa-phone"></i> --> Phone: (123) 456-7890</p>
+        <p><!-- <i class="fas fa-envelope"></i> --> Email: info@realestateagency.com</p>
+      </div>
+  
+      <!-- Opening Hours Section -->
+      <div class="footer-section">
+        <h3><i class="fas fa-clock"></i> Opening Hours</h3>
+        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+        <p>Saturday: 10:00 AM - 4:00 PM</p>
+        <p>Sunday: Closed</p>
+      </div>
+  
+     <!-- Follow Us Section -->
+      <div class="footer-section">
+        <h3><!-- <i class="fas fa-share-alt"></i> --> Follow Us</h3>
+        <div class="social-icons-footer">
+          <a href="https://x.com/" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://ar.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; 2024 Real Estate Agency. All rights reserved.</p>
+      <p>Designed by <a href="https://zonofal.com" target="_blank">Zonofal</a></p>
+    </div>
+  </footer>
+  
+  
+<!-- powerful, lightweight fuzzy-search library, with zero dependencies. -->
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
+
+<!-- function to include the search-properties.js script -->
+<script src="assets/scripts/search-properties.js"></script>
+
+<!-- main js file -->
+<script src="assets/scripts/script.js"></script>
+</body>
+</html>

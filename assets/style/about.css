@@ -1,0 +1,157 @@
+/* ABOUT PAGE */
+
+/* Hero Section */
+.about-hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://res.cloudinary.com/dolmulmgp/image/upload/v1776879546/about-us-123_cfji1b.jpg') center/cover no-repeat;
+  color: var(--background-white);
+  text-align: center;
+  padding: 200px 20px;
+}
+
+.about-hero h1 {
+    color: var(--background-white);
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* About Section Layout */
+.about-section {
+  padding: 80px 20px;
+  background: var(--background-white);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  align-items: center;
+}
+
+.about-grid.reverse {
+  direction: ltr;
+}
+
+.about-grid.reverse .about-text {
+  direction: ltr;
+}
+
+.about-text h2 {
+  color: var(--primary-navy-blue);
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: var(--text-dark-gray);
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* Core Values */
+.core-values {
+  background: var(--background-light-gray);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.core-values h2 {
+  color: var(--primary-navy-blue);
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.value-card {
+  background: var(--background-white);
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.15);
+}
+
+.value-card i {
+  font-size: 2rem;
+  color: var(--accent-sky-blue);
+  margin-bottom: 15px;
+}
+
+.value-card h3 {
+  color: var(--primary-navy-blue);
+  margin-bottom: 10px;
+}
+
+.value-card p {
+  color: var(--text-dark-gray);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* CTA Section */
+.about-cta {
+  background: var(--primary-navy-blue);
+  color: var(--background-white);
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.about-cta p {
+  margin-bottom: 25px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: var(--accent-sky-blue);
+  color: var(--background-white);
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 700;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: var(--accent-sky-blue-hover, #0ea5e9);
+}
+
+/* Responsive Layout */
+@media (max-width: 992px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-grid.reverse {
+    direction: ltr;
+  }
+
+  .about-image {
+    order: -1;
+  }
+}

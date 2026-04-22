@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your trusted real estate agency for buying, selling, and renting properties.">
+    <title>Real Estate Agency</title>
+    <link rel="stylesheet" href="assets/style/index.css">
+    <link rel="stylesheet" href="assets/style/contact.css">
+
+    <!-- google font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+
+   <!-- favicon -->
+     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="assets/favicon/site.webmanifest">
+
+    <!-- font awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Header -->
+<header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">Real Estate Agency</a>
+        <!-- Hamburger Menu Icon -->
+        <button class="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <!-- Navigation -->
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="properties.html">Properties</a>
+            <a href="agents.html">Agents</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- === CONTACT PAGE === -->
+
+<!-- Hero Section -->
+<section class="contact-hero">
+  <div class="container-contact">
+    <h1>Contact Us</h1>
+    <p>We’re here to help you with any questions about buying, selling, or renting your next property.</p>
+  </div>
+</section>
+
+<!-- Contact Info + Form Section -->
+<section class="contact-section">
+  <div class="container contact-grid">
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p>Reach out to us through any of the following methods, and one of our agents will respond shortly.</p>
+
+      <ul>
+        <li><i class="fa-solid fa-phone"></i> +1 (234) 567-890</li>
+        <li><i class="fa-solid fa-envelope"></i> info@youragency.com</li>
+        <li><i class="fa-solid fa-location-dot"></i> 123 Oceanview Ave, Miami, FL</li>
+      </ul>
+
+      <div class="social-icons-contact">
+        <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://ar.linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form" action="#" method="post">
+      <h2>Send a Message</h2>
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your name">
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required placeholder="you@example.com">
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Subject of your message">
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required placeholder="Write your message here..."></textarea>
+      </div>
+
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+
+  </div>
+</section>
+
+<!-- Map Section -->
+<section class="map-section">
+  <div class="container-map-contact">
+    <h2>Find Us</h2>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3584.047921692981!2d-80.19179068497348!3d25.761679983628077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b6f5c6c42dff%3A0x1fdcf6c5d7e62e83!2sMiami%2C%20FL!5e0!3m2!1sen!2sus!4v1698688888888!5m2!1sen!2sus"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+
+
+ <!-- Footer Section -->
+<footer class="footer">
+    <div class="footer-container">
+      <!-- Address Section -->
+      <div class="footer-section">
+        <h3><i class="fas fa-map-marker-alt"></i> Address</h3>
+        <p>123 Main Street, Doral, FL 33178</p>
+      </div>
+  
+      <!-- Contact Section -->
+      <div class="footer-section">
+        <h3><i class="fas fa-phone-alt"></i> Contact</h3>
+        <p><!-- <i class="fas fa-phone"></i> --> Phone: (123) 456-7890</p>
+        <p><!-- <i class="fas fa-envelope"></i> --> Email: info@realestateagency.com</p>
+      </div>
+  
+      <!-- Opening Hours Section -->
+      <div class="footer-section">
+        <h3><i class="fas fa-clock"></i> Opening Hours</h3>
+        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+        <p>Saturday: 10:00 AM - 4:00 PM</p>
+        <p>Sunday: Closed</p>
+      </div>
+  
+    <!-- Follow Us Section -->
+      <div class="footer-section">
+        <h3><!-- <i class="fas fa-share-alt"></i> --> Follow Us</h3>
+        <div class="social-icons-footer">
+          <a href="https://x.com/" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://ar.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; 2024 Real Estate Agency. All rights reserved.</p>
+      <p>Designed by <a href="https://zonofal.com" target="_blank">Zonofal</a></p>
+    </div>
+  </footer>
+  
+  
+
+    <script src="assets/scripts/script.js"></script>
+</body>
+</html>
